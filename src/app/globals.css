@@ -1,0 +1,89 @@
+@import "tailwindcss";
+
+:root {
+  --background: #05070b;
+  --foreground: #eaf0ff;
+  --muted: #93a3c6;
+  --panel: rgba(255, 255, 255, 0.06);
+  --panel-strong: rgba(255, 255, 255, 0.09);
+  --panel-border: rgba(255, 255, 255, 0.12);
+  --base-blue: #0052ff;
+  --base-blue-2: #2b79ff;
+  --glow: rgba(0, 82, 255, 0.55);
+}
+
+@theme inline {
+  --color-bg: var(--background);
+  --color-fg: var(--foreground);
+  --color-muted: var(--muted);
+  --color-panel: var(--panel);
+  --color-panel-strong: var(--panel-strong);
+  --color-panel-border: var(--panel-border);
+  --color-base-blue: var(--base-blue);
+  --color-base-blue-2: var(--base-blue-2);
+  --color-glow: var(--glow);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+}
+
+html,
+body {
+  height: 100%;
+}
+
+.cursor-none,
+.cursor-none * {
+  cursor: none !important;
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+@keyframes floatY {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -18px, 0);
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes drift {
+  0% {
+    transform: translate3d(-2%, 0, 0) rotate(0deg);
+  }
+  50% {
+    transform: translate3d(2%, 0, 0) rotate(10deg);
+  }
+  100% {
+    transform: translate3d(-2%, 0, 0) rotate(0deg);
+  }
+}
+
+@keyframes particle {
+  0% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.18;
+  }
+  50% {
+    transform: translate3d(0, -26px, 0);
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.18;
+  }
+}
